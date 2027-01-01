@@ -1,5 +1,6 @@
 # 🇭🇰 香港六合彩 AI 預測儀表板 (HK MarkSix AI Dashboard) v4.0.0
 
+#https://raymondtszkiu.github.io/mark-six-ai/ #
 ## 1. 系統架構與資料流 (System Architecture & Data Flow)
 * **自動化排程 (CI/CD):** 透過 GitHub Actions 設定 Cron Job (`15 14 * * *`)，於香港時間每日 22:15 自動觸發。
 * **數據擷取 (Scraping):** Python 腳本對 `lotto-8.com` 發起迴圈分頁請求 (Pagination Loop)，穩定提取最新 4 頁（約 100 期）的實體開獎數據。
